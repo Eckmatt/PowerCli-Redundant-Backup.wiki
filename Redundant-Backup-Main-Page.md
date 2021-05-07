@@ -13,7 +13,7 @@ Successful use of this script will require the following provisions on your envi
 ### Step 2: Script Variables
 In its current implementation, this script requires you go into an ISE to change the variables to match your environment.
 
-* ListOfNames - This is the filepath to a text file containing the list of names of VMs you want to copy. You should enter the name of the VM as it appears in vCenter
+* ListOfNames - This is the filepath to a text file containing the list of names of VM(s) you want to copy. You should create this text file and enter the name of the VM(s) as it appears in vCenter.
 
 * getDisk - This correlates to the number of the disk that you wish to use for the backup. For added security, this script keeps the disk used for backups offline by default. If you do not know the disk number, you need to access "diskpart" via the command line, and then enter "list disk". This will list all of your connected disks, their status, as well as their number. Enter the number of your disk here.
 
