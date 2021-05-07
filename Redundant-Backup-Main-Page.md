@@ -28,4 +28,7 @@ In its current implementation, this script requires you go into an ISE to change
 There are important things you should know when using this script. It is **highly recommended** that you make sure none of the VMs you wish to backup are being used at the moment, as this script must shutdown the VM and remove all attached media in order to create the backup. Furthermore, depending on the size and number of VMs, the backup process can take a long time. As such, in an enterprise environment, it is **highly recommended** that this script is only used during an event of pre-scheduled maintenance or downtime (For example, a Weekend)
 
 ### Step 4: Test
-To test this script in your own environment, simply configure all of the variables to your liking, and run the script! If the script works successfully, after it is finished running, you should find an OVA file under the filepath you specified that contains the 
+To test this script in your own environment, simply configure all of the variables to your liking, and run the script! If the script works successfully, after it is finished running, you should find an OVA file under the filepath you specified that contains the OVA file
+
+### Step 5: Automation
+To automate this script with Windows Task Manager, there is a comprehensive walkthrough that can be found [here](https://community.spiceworks.com/how_to/17736-run-powershell-scripts-from-task-scheduler).
