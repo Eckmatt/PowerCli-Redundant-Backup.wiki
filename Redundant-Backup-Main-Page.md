@@ -15,7 +15,7 @@ In its current implementation, this script requires you go into an ISE to change
 
 * ListOfNames - This is the filepath to a text file containing the list of names of VM(s) you want to copy. You should create this text file and enter the name of the VM(s) as they appear in vCenter.
 
-* getDisk - This correlates to the number of the disk that you wish to use for the backup. For added security, this script keeps the disk used for backups offline by default. If you do not know the disk number, you need to access "diskpart" via the command line, and then enter "list disk". This will list all of your connected disks, their status, as well as their number. Enter the number of your disk here.
+* getDisk - This correlates to the number of the disk that you wish to use for the backup. For added security, this script keeps the disk used for backups offline by default. If you do not know the disk number, you need to access "diskpart" via the command line, and then enter "list disk". This will list all of your connected disks, their status, as well as their number. Enter the number of your disk here. If you do not wish to offline the disk, there are comments within the script detailing which lines should be commented out.
 
 * serverIP - This contains the IP address of your vCenter server.
 
@@ -26,3 +26,6 @@ In its current implementation, this script requires you go into an ISE to change
 
 ### Step 3: Usage
 There are important things you should know when using this script. It is **highly recommended** that you make sure none of the VMs you wish to backup are being used at the moment, as this script must shutdown the VM and remove all attached media in order to create the backup. Furthermore, depending on the size and number of VMs, the backup process can take a long time. As such, in an enterprise environment, it is **highly recommended** that this script is only used during an event of pre-scheduled maintenance or downtime (For example, a Weekend)
+
+### Step 4: Test
+To test this script in your own environment, simply configure all of the variables to your liking, and run the script! If the script works successfully, after it is finished running, you should find an OVA file under the filepath you specified that contains the 
